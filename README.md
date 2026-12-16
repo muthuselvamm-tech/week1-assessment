@@ -2,4 +2,4 @@
 
 Week 1 assessment project (Python, Pandas, Git).
 
-Status: In progress
+Status: Under review
