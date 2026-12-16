@@ -2,8 +2,7 @@
 
 Week 1 assessment project (Python, Pandas, Git).
 
-<<<<<<< HEAD
-Status: Analysis complete
+Status: Analysis complete, under review
 
 ## Project structure
 
@@ -36,6 +35,3 @@ Note: `src/analysis.py` contains the `%timeit` magic, so run it with `ipython sr
 3. IT is the largest team (3); Finance has the highest average (90,000) and Sales the lowest (41,000).
 4. Chennai has the most employees (4 of 8).
 5. Highest paid is Karthik (Finance, Mumbai, 90,000); lowest is Arun (Sales, Chennai, 30,000).
-=======
-Status: Under review
->>>>>>> main
